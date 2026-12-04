@@ -87,7 +87,9 @@
 	"DownloadArtLibraries": "https://docs.millmagesoftware.com/0.9/Resources/",
 	"FeatureRequest": "https://millmage.fider.io/",
 	"RestAPI": "https://github.com/LightBurnSoftware/LightBurn-REST",
-	"HowLicenseWorks": "https://docs.millmagesoftware.com/0.9/LicenseFAQs/#how-the-license-works"
+	"HowLicenseWorks": "https://docs.millmagesoftware.com/0.9/LicenseFAQs/#how-the-license-works",
+	"MillMageFactSheet": "https://docs.millmagesoftware.com/0.9/MillMageFactSheet",
+	"CNCCoordinateRequirements": "https://docs.millmagesoftware.com/0.9/MillMageFactSheet/#cad-cam-and-control-capabilities"
 }
 
 
